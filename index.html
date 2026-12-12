@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TOXSCREEN의 화합물 스크리닝 검증 설계와 가상 샘플 보고서를 살펴보세요.">
+  <meta name="color-scheme" content="light">
+  <title>TOXSCREEN | 화합물 스크리닝 검증 사례</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./" aria-label="TOXSCREEN 홈"><span aria-hidden="true">T</span> TOXSCREEN</a>
+      <nav aria-label="페이지 탐색">
+        <a href="#validation">검증 설계</a>
+        <a href="#sample-report">샘플 보고서</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">연구용 프로토타입 · 프로젝트 사례</p>
+          <h1 id="hero-title">화합물 스크리닝<br>결과와 근거를<br class="desktop-break"> 한 화면에서</h1>
+          <p class="intro">TOXSCREEN은 시험 항목별 결과에 검증 방식, 적용 범위, 타깃 라벨의 출처를 연결한 연구용 프로토타입입니다.</p>
+          <div class="hero-actions">
+            <a class="button" href="#sample-report">샘플 보고서 보기 <span aria-hidden="true">↓</span></a>
+            <a class="secondary" href="#validation">검증 설계 살펴보기 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="preview" aria-label="가상 샘플 보고서 미리보기">
+          <div class="preview-top"><strong>스크리닝 보고서</strong><span>가상 예시</span></div>
+          <div class="preview-status">
+            <p>검토 상태</p>
+            <strong><span class="status-dot" aria-hidden="true"></span>판단 보류</strong>
+            <p>유사 화합물군에 대한 평가 근거가 부족합니다.</p>
+          </div>
+          <dl class="preview-fields">
+            <div><dt>입력</dt><dd>가상 화합물 A</dd></div>
+            <div><dt>시험 항목</dt><dd>예시 시험 항목 A</dd></div>
+            <div><dt>평가 방식</dt><dd>그룹 교차검증</dd></div>
+          </dl>
+          <a class="preview-link" href="#sample-report">보고서에서 적용 범위와 다음 검토 항목 보기 <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section wrap" id="validation" aria-labelledby="validation-title">
+      <div class="section-heading">
+        <h2 id="validation-title">검증 설계</h2>
+        <p>두 평가 방식은 분할 기준과 적용 범위를 구분해 기록했습니다. 결과는 각 평가 조건 안에서 해석합니다.</p>
+      </div>
+      <div class="method-grid">
+        <article class="method">
+          <h3>분자 골격 기준 분할</h3>
+          <p>분자 골격을 기준으로 학습·평가 데이터를 나누고 여러 분할에서 평가했습니다. 학습에 쓰인 화합물과 골격이 다른 입력에 대한 근거를 확인하는 방식입니다.</p>
+        </article>
+        <article class="method">
+          <h3>유사도 그룹 교차검증</h3>
+          <p>일부 시험 항목은 구조가 유사한 화합물을 같은 클러스터에 묶어 검증했습니다. 학습과 평가는 그룹 단위로 나뉩니다.</p>
+        </article>
+        <article class="method">
+          <h3>타깃 라벨의 출처</h3>
+          <p>시험 항목 이름에서 규칙으로 추출한 타깃 라벨을 출처 시험 항목에 연결했습니다. 외부 레퍼런스 매핑이 필요한 항목을 검토할 수 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section report-section" id="sample-report" aria-labelledby="report-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="report-title">샘플 보고서</h2>
+          <p>가상 입력으로 구성한 예시입니다. 보고서의 평가 상태와 결론은 설명용입니다.</p>
+        </div>
+        <article class="report" aria-labelledby="report-case">
+          <header class="report-header">
+            <div>
+              <p class="report-id">DEMO-001 · 가상 예시</p>
+              <h3 id="report-case">가상 화합물 A</h3>
+              <p>예시 시험 항목 A</p>
+            </div>
+            <strong class="status"><span class="status-dot" aria-hidden="true"></span>판단 보류</strong>
+          </header>
+          <dl class="report-fields">
+            <div><dt>보류 사유</dt><dd>입력과 유사한 화합물군의 평가 근거가 부족한 상황을 가정했습니다.</dd></div>
+            <div><dt>검증 방식</dt><dd>구조 유사도 클러스터를 기준으로 그룹 교차검증을 수행하는 예시입니다.</dd></div>
+            <div><dt>라벨 출처</dt><dd>예시 시험 항목 A의 이름에서 추출했습니다. 외부 레퍼런스 매핑은 별도 검토 항목입니다.</dd></div>
+            <div><dt>다음 검토</dt><dd>입력과 시험 항목을 확인하고 적용 범위를 판단할 추가 근거가 있는지 검토합니다.</dd></div>
+          </dl>
+        </article>
+        <a class="secondary report-source" href="https://github.com/micky7909/toxscreen-case-study/blob/main/SAMPLE-REPORT.md">GitHub에서 샘플 보고서 원문 보기 <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>TOXSCREEN · 공개 프로젝트 사례</span>
+      <a href="https://github.com/micky7909/toxscreen-case-study">GitHub 사례 문서 <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
